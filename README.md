@@ -1,1 +1,1 @@
-This project is aimed at helping windows users to monitor and fix network issues on their PCs
+This project helps Windows users monitor and troubleshoot network issues on their PCs. It includes tools for running speed tests and traceroutes, diagnosing network problems, monitoring packets, flushing the DNS cache, resetting Winsock, clearing the ARP cache, viewing network topology, and checking Wi-Fi and network adapter information.
