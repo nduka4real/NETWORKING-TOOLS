@@ -1,0 +1,21 @@
+@echo off
+setlocal
+title NDUKS TECH Network Doctor v2.2
+cd /d "%~dp0"
+
+echo Starting Network Doctor...
+echo.
+
+where py >nul 2>&1
+if %errorlevel%==0 (
+    py -3 network_doctor_v2.2.py
+) else (
+    python network_doctor_v2.2.py
+)
+
+if errorlevel 1 (
+    echo.
+    echo Network Doctor could not start.
+    echo Make sure Python 3.10 or newer is installed and the file "network_doctor_v2.2.py" is in this folder.
+    pause
+)
