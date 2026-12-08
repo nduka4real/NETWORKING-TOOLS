@@ -1,0 +1,133 @@
+INTRODUCING NDUKS TECH NETWORK DOCTOR v5.1
+
+One Powerful Toolkit. Multiple Platforms. Smarter Network and Systems Administration.
+
+Technology infrastructure is becoming increasingly complex, and managing networks, servers, virtual machines and connectivity requires the right diagnostic tools.
+
+Introducing  NDUKS TECH Network Doctor v5.1 — an advanced Windows-based network troubleshooting and systems administration toolkit developed by NDUKS TECH to simplify network diagnostics, monitoring, repair and remote infrastructure management.
+Network Doctor brings several essential IT administration capabilities together in one desktop application, helping network engineers, system administrators, IT support professionals and infrastructure technicians troubleshoot problems and monitor their environments more efficiently.
+
+WHAT CAN NDUKS TECH NETWORK DOCTOR v5.1 DO?
+
+1. Network Diagnostics and Repair: Identify common network connectivity problems and perform essential troubleshooting operations, including:
+ Smart network diagnosis.
+Before-and-after network configuration comparison.
+ DNS cache flushing.
+ Winsock reset.
+ TCP/IP stack reset.
+ IP configuration and network adapter inspection.
+ ARP cache management.
+ Network configuration inspection and repair.
+
+2. Internet Speed Testing :Measure internet download and upload performance using Google's Measurement Lab (M-Lab) NDT7 technology. Features include:
+Download speed measurement.
+ Upload speed measurement.
+ Network latency monitoring.
+ M-Lab server discovery.
+ Separate download and upload testing.
+
+3. Live Network Monitoring: Monitor network performance and connectivity in real time.
+Live latency monitoring.
+ Packet-loss monitoring.
+ Continuous ping testing.
+ Network throughput monitoring.
+ Incoming and outgoing traffic measurements.
+ Session data transfer tracking.
+4. Network Topology and Device Discovery:Discover devices across your network and visualize the network environment.
+Scan networks across physical and virtual network interfaces.
+ Discover connected devices.
+ Display device IP addresses.
+ Identify MAC addresses.
+ Display discovered hostnames.
+ Perform best-effort operating system fingerprinting.
+ View discovered devices in a network topology interface.
+
+5. Wi-Fi Analysis: Understand your wireless environment and identify nearby access points.
+View current Wi-Fi connection information.
+ Discover nearby wireless access points.
+ Display SSIDs and BSSIDs.
+ Examine signal strength.
+ Identify Wi-Fi channels and frequency bands.
+ View authentication information.
+ Visualize channel overlap to help identify wireless congestion.
+6. Remote Server Administration – SSH and RDP**
+Connect to remote servers and execute administrative commands.
+Supported remote administration includes:
+
+ SSH access to Linux servers.
+ SSH access to Windows Server.
+ SSH access to VMware ESXi.
+ SSH access to Proxmox VE.
+ Remote Desktop Protocol (RDP) launcher for Windows Server.
+ Password-based SSH authentication.
+ Optional sudo execution for Linux administration.
+ Remote command execution and output inspection.
+
+7. Extensive SysAdmin Command Library
+Network Doctor v5.1 includes a command reference containing 387 administrative and troubleshooting commands across six platform categories
+
+Supported platforms:
+ Windows 10/11 – CMD and PowerShell.
+-Windows Server – Active Directory, DNS and DHCP.
+ Linux – Red Hat Enterprise Linux, Ubuntu and Kali Linux.
+-VMware ESXi – SSH administration.
+Microsoft Hyper-V – PowerShell administration.
+ Proxmox VE – SSH administration.
+The command library covers:
+ Network troubleshooting.
+DNS and DHCP administration.
+ Active Directory diagnostics.
+Windows services and event logs.
+Linux system logs and services.
+CPU and memory monitoring.
+ Disk and storage diagnostics.
+ Process monitoring.
+Virtual machine and hypervisor administration.
+Cluster and infrastructure diagnostics.
+
+8. Hyper-V, VMware and Proxmox Administration
+Manage and troubleshoot virtualization infrastructure with platform-specific administrative command references. Inspect virtual networking, host configuration, storage, virtual machines, performance and cluster-related information.
+
+9. Automatic Network Watchdog
+Monitor network health automatically using scheduled checks.
+ Configure monitoring intervals.
+Start and stop automatic health checks.
+ Record monitoring results.
+ Maintain CSV logs.
+ Review network health history.
+
+10. Centralized STOP ALL Control: Network Doctor includes a prominent STOP ALL control accessible from the application interface. This requests cooperative cancellation of active monitoring, speed testing, watchdog activity and supported background operations.
+
+ 🖥️ BUILT FOR IT PROFESSIONALS
+
+NDUKS TECH Network Doctor v5.1 is designed to support:
+
+Network Engineers.
+System Administrators.
+IT Support Engineers.
+ Infrastructure Engineers.
+ Windows Server Administrators.
+ Linux Administrators.
+ VMware and Hyper-V and  Proxmox Administrators.
+Network Support Technicians.
+IT Consultants and Managed Service Providers.
+
+ 🌐 WHY NDUKS TECH NETWORK DOCTOR?
+
+Instead of constantly switching between different diagnostic utilities, terminal windows and administrative tools, Network Doctor provides a centralized interface for many everyday network and infrastructure management tasks.
+It combines network diagnostics, monitoring, troubleshooting, Wi-Fi analysis, remote access and multi-platform command references in one application.
+It is designed to make IT administration more organized, accessible and efficient.
+
+  THE TECHNOLOGY BEHIND THE PROJECT
+
+Product: NDUKS TECH Network Doctor  
+Version: 5.1  
+Developer: NDUKS TECH/AKPATI NDUKA SUNDAY
+Platform:Windows 10/11 desktop  
+Technology: Python, Tkinter, PowerShell, Paramiko and Measurement Lab NDT7.
+OUR VISION
+At NDUKS TECH, we believe that powerful IT administration tools should be practical, accessible and efficient.
+Network Doctor is part of our commitment to developing technology solutions that help individuals, businesses and IT professionals manage their digital infrastructure with greater confidence.
+NDUKS TECH NETWORK DOCTOR v5.1
+Diagnose. Monitor. Repair. Map. Secure your connectivity. Manage your infrastructure.
+NDUKS TECH — Technology. Connectivity. Innovation.
